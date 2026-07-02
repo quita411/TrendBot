@@ -1,0 +1,2 @@
+# TrendBot
+Telegram AI Assistant
